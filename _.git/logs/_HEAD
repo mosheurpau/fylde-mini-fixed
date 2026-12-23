@@ -1,0 +1,10 @@
+0000000000000000000000000000000000000000 600539bbd8fa2d2eb01836341e296d0c2a98e023 Candidate <candidate@example.com> 1798025022 +0000	commit (initial): Starting code
+600539bbd8fa2d2eb01836341e296d0c2a98e023 c8595435bc385b4ec79a33c9b63319a3775357e4 Candidate <candidate@example.com> 1798025027 +0000	commit: Add lockfile
+c8595435bc385b4ec79a33c9b63319a3775357e4 134c6a85431beb4dc7a35b799e976b2f9a305297 Candidate <candidate@example.com> 1798025057 +0000	commit: Fix order totals: add delivery numerically, extract VAT from inclusive prices
+134c6a85431beb4dc7a35b799e976b2f9a305297 5cb5cd82cfe8f5b2a51d7d7912a598e2175bfebe Candidate <candidate@example.com> 1798025057 +0000	commit: Fix price lock lasting almost 26 days
+5cb5cd82cfe8f5b2a51d7d7912a598e2175bfebe d2e7524896565c86393051d222f3104cb25bda5a Candidate <candidate@example.com> 1798025057 +0000	commit: Fix price lock using the oldest dispatch instead of the latest
+d2e7524896565c86393051d222f3104cb25bda5a fa4c9ef71fae16269450f4df03aceb0e935dbc98 Candidate <candidate@example.com> 1798025057 +0000	commit: Stop customers reading other customers' orders
+fa4c9ef71fae16269450f4df03aceb0e935dbc98 b333d3cf981504d9b693c460197406641827cc28 Candidate <candidate@example.com> 1798025057 +0000	commit: Make the paid webhook safe to receive more than once
+b333d3cf981504d9b693c460197406641827cc28 744283ef12feba6f24478b0a70976bde6aa46ebf Candidate <candidate@example.com> 1798025057 +0000	commit: Give the referral reward for the first paid order only
+744283ef12feba6f24478b0a70976bde6aa46ebf 3379fdbb3b577b20936ff136977c05c369ef6945 Candidate <candidate@example.com> 1798025057 +0000	commit: Reject zero, negative and fractional quantities
+3379fdbb3b577b20936ff136977c05c369ef6945 ffa92645664d1b42a2588bba8910783f3af844ca Candidate <candidate@example.com> 1798025057 +0000	commit: Implement nextDispatchDate
